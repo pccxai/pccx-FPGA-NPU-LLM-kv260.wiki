@@ -1,0 +1,1 @@
+# Gemma3N E4B architecture
